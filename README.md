@@ -48,7 +48,7 @@ Quand le mod est chargé, `[NoXmasLoadingMusic] charge` apparaît dans `python.l
 
 Mod réalisé avec Claude (l'IA d'Anthropic).
 
-Conçu pour le client EU 2.4.2.2, Opé des fêtes 2026-2027.
+Testé et fonctionnel sur le client EU 2.4.2.2, Opé des fêtes 2026-2027.
 
 ---
 
@@ -96,4 +96,4 @@ When the mod is loaded, `[NoXmasLoadingMusic] charge` appears in `python.log` / 
 
 Mod made with Claude (Anthropic's AI).
 
-Built for the EU client 2.4.2.2, Holiday Ops 2026-2027.
+Tested and working on the EU client 2.4.2.2, Holiday Ops 2026-2027.
